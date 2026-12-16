@@ -1,67 +1,49 @@
-# portfolio-geoprocessamento
-Portfólio de aplicações em QGIS, sensoriamento remoto, geomorfometria, hidrometeorologia e análise de dados geoespaciais.
 # Portfólio de Geoprocessamento e Sensoriamento Remoto
 
-Letícia Ribeiro dos Santos
-Mestranda em Meteorologia — IAG/USP
+**Letícia Ribeiro dos Santos**
+
+Mestranda em Meteorologia — IAG/USP  
 Licenciada em Ciências Biológicas — IFSP
 
-## Apresentação
+## Projetos
 
-Este repositório reúne aplicações de geotecnologias desenvolvidas durante minha formação acadêmica e pesquisa de mestrado, com ênfase em monitoramento ambiental, análise espacial e processamento de dados georreferenciados.
+### 1. Análise espacial de alertas de desmatamento
 
-## 1. Caracterização geomorfométrica
+Estudo independente desenvolvido com dados públicos do
+MapBiomas Alerta e limites municipais do IBGE.
 
-- Processamento de modelos digitais de terreno de 1 metro.
-- Declividade e orientação de vertentes.
-- Sombreamento do relevo.
-- Curvas de nível.
-- Rugosidade do terreno.
-- TPI, TPIz e TRI.
-- Curvaturas do terreno.
-- Classificação do relevo por Geomorphons.
+Área de estudo: São Roque, SP.
+Período analisado: 2019–2025.
 
-## 2. Sensoriamento remoto
+- Processamento de dados vetoriais.
+- Interseção espacial e cálculo de áreas.
+- Auditoria e correção de geometrias.
+- Estatísticas temporais.
+- Automatização com Python e QGIS.
 
-- Processamento de imagens Sentinel-2.
-- Análise de índices espectrais de vegetação.
-- NDVI e NDMI.
-- Análises multitemporais.
-- Controle de qualidade de imagens orbitais.
-- Integração de dados raster e vetoriais.
+[Acessar projeto, mapas, resultados e código](mapbiomas-alerta/README.md)
 
-## 3. Hidrometeorologia
+### 2. Monitoramento ambiental e hidrometeorologia
 
-- Caracterização topográfica e hidrológica.
-- Análises HAND e DTW.
-- Relações entre relevo, água e vegetação.
-- Integração de informações meteorológicas e ambientais.
+Pesquisa de mestrado em desenvolvimento no IAG/USP,
+com aplicação de geotecnologias à viticultura.
 
-## 4. Geoprocessamento
+- Processamento de MDT e dados LiDAR.
+- Geomorfometria e análise hidrológica.
+- Sensoriamento remoto com Sentinel-2.
+- Índices espectrais de vegetação.
+- Auditoria e controle de qualidade.
 
-- Delimitação de propriedades e talhões.
-- Elaboração de mapas temáticos.
-- Processamento de bases cartográficas.
-- Sistemas de referência de coordenadas.
-- Análises espaciais e estatísticas zonais.
+Os produtos da pesquisa serão disponibilizados
+mediante autorização para divulgação.
 
-## 5. Automatização e qualidade dos dados
+## Ferramentas
 
-- Desenvolvimento de scripts Python e PyQGIS.
-- Automatização de rotinas de processamento.
-- Auditoria de dados geoespaciais.
-- Documentação metodológica.
-- Rastreabilidade e reprodutibilidade científica.
-
-## Ferramentas utilizadas
-
-QGIS | Python | PyQGIS | GRASS GIS | GDAL | Google Earth Engine
-
-## Observações
-
-A pesquisa de mestrado encontra-se em desenvolvimento. Este portfólio apresenta uma seleção de metodologias e produtos autorizados para divulgação, preservando os dados e resultados inéditos da dissertação.
+QGIS | PyQGIS | Python | GRASS GIS | GDAL |
+Google Earth Engine
 
 ## Contato
 
 - E-mail: le.ribeiro@usp.br
 - [Currículo Lattes](https://lattes.cnpq.br/9544220509227469)
+
