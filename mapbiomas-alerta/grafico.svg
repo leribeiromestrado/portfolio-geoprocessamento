@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="480" viewBox="0 0 900 480">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial,sans-serif" fill="#222">
+<text x="40" y="36" font-size="23" font-weight="bold">Área dos alertas recortados — São Roque (SP)</text>
+<text x="40" y="61" font-size="15">Ano de detecção | 2019–2025 | hectares</text>
+<path d="M85 360.0 H865" stroke="#ddd"/>
+<text x="75" y="365.0" text-anchor="end" font-size="13">0.00</text>
+<path d="M85 290.0 H865" stroke="#ddd"/>
+<text x="75" y="295.0" text-anchor="end" font-size="13">0.20</text>
+<path d="M85 220.0 H865" stroke="#ddd"/>
+<text x="75" y="225.0" text-anchor="end" font-size="13">0.40</text>
+<path d="M85 149.99999999999997 H865" stroke="#ddd"/>
+<text x="75" y="154.99999999999997" text-anchor="end" font-size="13">0.60</text>
+<path d="M85 80.0 H865" stroke="#ddd"/>
+<text x="75" y="85.0" text-anchor="end" font-size="13">0.80</text>
+<rect x="115" y="360.0" width="62" height="0.0" fill="#a94b32"/>
+<text x="146" y="352.0" text-anchor="middle" font-size="14">0.0000</text>
+<text x="146" y="385" text-anchor="middle" font-size="14">2019</text>
+<rect x="223" y="360.0" width="62" height="0.0" fill="#a94b32"/>
+<text x="254" y="352.0" text-anchor="middle" font-size="14">0.0000</text>
+<text x="254" y="385" text-anchor="middle" font-size="14">2020</text>
+<rect x="331" y="360.0" width="62" height="0.0" fill="#a94b32"/>
+<text x="362" y="352.0" text-anchor="middle" font-size="14">0.0000</text>
+<text x="362" y="385" text-anchor="middle" font-size="14">2021</text>
+<rect x="439" y="360.0" width="62" height="0.0" fill="#a94b32"/>
+<text x="470" y="352.0" text-anchor="middle" font-size="14">0.0000</text>
+<text x="470" y="385" text-anchor="middle" font-size="14">2022</text>
+<rect x="547" y="116.08760723117393" width="62" height="243.91239276882607" fill="#a94b32"/>
+<text x="578" y="108.08760723117393" text-anchor="middle" font-size="14">0.6969</text>
+<text x="578" y="385" text-anchor="middle" font-size="14">2023</text>
+<rect x="655" y="360.0" width="62" height="0.0" fill="#a94b32"/>
+<text x="686" y="352.0" text-anchor="middle" font-size="14">0.0000</text>
+<text x="686" y="385" text-anchor="middle" font-size="14">2024</text>
+<rect x="763" y="360.0" width="62" height="0.0" fill="#a94b32"/>
+<text x="794" y="352.0" text-anchor="middle" font-size="14">0.0000</text>
+<text x="794" y="385" text-anchor="middle" font-size="14">2025</text>
+<text x="40" y="423" font-size="13">Fonte: MapBiomas Alerta, base publicada em 16/12/2026; limite IBGE 2024.</text>
+<text x="40" y="443" font-size="13">Zeros indicam ausência de registros no recorte consultado, não ausência comprovada de desmatamento.</text>
+<text x="40" y="463" font-size="13">Elaboração: Letícia Ribeiro dos Santos | Prévia para revisão.</text>
+</g></svg>
